@@ -1,0 +1,1 @@
+document.querySelectorAll("[data-model]").forEach(b=>b.addEventListener("click",()=>{const v=document.querySelector("model-viewer");if(v){v.src=b.dataset.model;v.poster=b.dataset.poster;}}));
