@@ -1,0 +1,2 @@
+# Khalsa 3D demo
+Extract ZIP and upload all contents at repository root. Settings > Pages > Deploy from a branch > main > /(root). Bootstrap and model-viewer (Three.js-based) load from CDN; internet required. GLB models and SVG wordmark are illustrative, not official CAD or logo. No backend. Contact uses external WhatsApp/email links. Demo pages noindex; sitemap intentionally empty. For local testing run python -m http.server 8000 and open localhost:8000. Do not upload confidential assets.
